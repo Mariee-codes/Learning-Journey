@@ -1,4 +1,4 @@
- .nav-list {
+ /* .nav-list {
     display: flex;
     gap: 1rem;
     flex-direction: column;
@@ -9,12 +9,12 @@
     margin: 0;
     padding: 0;
     list-style: none;
-    /* flex-wrap: wrap; */
+    /* flex-wrap: wrap; 
 }
 
 .nav-list li{
     flex-grow: 0; 
-    /* flex-shrink: 1; */
+     flex-shrink: 1; 
 } 
 
 
@@ -38,9 +38,9 @@
     background: blanchedalmond;
     border: 0cap;
     border-color: black;
-}
+} */
 
-/* body {
+ body {
   font-family: Poppins, sans-serif;
   padding: 2rem;
 }
@@ -53,15 +53,15 @@ h1 {
 .columns {
   display: flex;
   flex-direction: column;
-  gap: 2rem; */
-  /* width: 800px; */
-  /* border: 10px solid firebrick;
+  gap: 2rem;
+   width : 800px; 
+   border: 10px solid firebrick;
 }
 
-.columns > * { */
-  /* flex-shrink: 1; */
-  /* flex-grow: 1; */
-  /* flex-basis:100 ;
+.columns > * { 
+   flex-shrink: 1; 
+   flex-grow: 1; 
+   flex-basis:100 ;
 }
 
 
@@ -73,4 +73,9 @@ h1 {
 .card {
   background: #6bbf59;
   padding: 1rem;
-} */
+} 
+
+.card:nth-child(2) {
+    background: pink;
+    align-self: flex-start;
+}
