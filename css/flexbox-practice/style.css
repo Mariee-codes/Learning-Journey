@@ -1,21 +1,24 @@
-/* .nav-list {
+ .nav-list {
     display: flex;
-    gap: 1.5rem;
+    gap: 1rem;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100vh;
 
 
     margin: 0;
     padding: 0;
     list-style: none;
-    flex-wrap: wrap;
+    /* flex-wrap: wrap; */
 }
 
 .nav-list li{
-    flex-grow: 1;
-    flex-shrink: 1;
-} */
+    flex-grow: 0; 
+    /* flex-shrink: 1; */
+} 
 
 
-/* .columns {
+.columns {
     display: flex;
     gap: 2rem;
 }
@@ -29,10 +32,15 @@
 .card{
     padding: 1rem;
     background: hsl(var(--clr-green));
-} */
+} 
 
+.nova-nu {
+    background: blanchedalmond;
+    border: 0cap;
+    border-color: black;
+}
 
-body {
+/* body {
   font-family: Poppins, sans-serif;
   padding: 2rem;
 }
@@ -45,15 +53,15 @@ h1 {
 .columns {
   display: flex;
   flex-direction: column;
-  gap: 2rem;
+  gap: 2rem; */
   /* width: 800px; */
-  border: 10px solid firebrick;
+  /* border: 10px solid firebrick;
 }
 
-.columns > * {
+.columns > * { */
   /* flex-shrink: 1; */
   /* flex-grow: 1; */
-  flex-basis:100 ;
+  /* flex-basis:100 ;
 }
 
 
@@ -65,4 +73,4 @@ h1 {
 .card {
   background: #6bbf59;
   padding: 1rem;
-}
+} */
