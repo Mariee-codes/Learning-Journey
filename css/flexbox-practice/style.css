@@ -1,4 +1,4 @@
-.nav-list {
+/* .nav-list {
     display: flex;
     gap: 1.5rem;
 
@@ -12,4 +12,50 @@
 .nav-list li{
     flex-grow: 1;
     flex-shrink: 1;
+} */
+
+
+/* .columns {
+    display: flex;
+    gap: 2rem;
+}
+
+
+.columnns > * {
+     flex-shrink: 0;
+
+
+}
+.card{
+    padding: 1rem;
+    background: hsl(var(--clr-green));
+} */
+
+
+body {
+  font-family: Poppins, sans-serif;
+  padding: 2rem;
+}
+
+h1 {
+  color: #e8603c;
+  font-size: 3rem;
+}
+
+.columns {
+  display: flex;
+  gap: 2rem;
+  /* width: 800px; */
+  border: 10px solid firebrick;
+}
+
+.columns > * {
+  flex-shrink: 1;
+  flex-grow: 1;
+  flex-basis:0 ;
+}
+
+.card {
+  background: #6bbf59;
+  padding: 1rem;
 }
