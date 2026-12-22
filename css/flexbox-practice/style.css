@@ -40,7 +40,7 @@
     border-color: black;
 } */
 
- body {
+ /* body {
   font-family: Poppins, sans-serif;
   padding: 2rem;
 }
@@ -78,4 +78,11 @@ h1 {
 .card:nth-child(2) {
     background: pink;
     align-self: flex-start;
+} */
+
+.grid-container{
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+    grid-template-rows: 200px 200px 200px;
+    gap: 1em;
 }
